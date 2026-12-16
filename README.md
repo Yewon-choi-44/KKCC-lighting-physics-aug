@@ -21,6 +21,7 @@
 | `docs/literature.md` | 선행 연구 조사 요약 |
 | `docs/decision_log.md` | 날짜별 결정 기록 (사전 고정의 근거) |
 | `docs/glossary.md` | 용어 풀이 |
+| `docs/capture_protocol.md` | 양성 대조 촬영 절차서 (휴대폰), 기록표 양식 `docs/captures_template.csv` |
 | `src/physcheck/` | 물리 검사 코드 (현재: 선형화, 마스크, 비율 사진, 중첩 잔차) |
 | `scripts/albumentations_random_demo.py` | Albumentations 조명 데모 (검사 장치의 양성 대조 후보) |
 | `configs/`, `data/` | 설정, 데이터 위치 안내 (데이터 자체는 커밋하지 않음) |
